@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Social Spark - Digital Marketing & Creative Design in Indore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 0.8)), url('https://placehold.co/1920x1080/111827/FFFFFF?text=Creative+Workspace');
+            background-size: cover;
+            background-position: center;
+        }
+        .gold-accent {
+            color: #D4AF37;
+        }
+        .btn-gold {
+            background-color: #D4AF37;
+            transition: background-color 0.3s ease;
+        }
+        .btn-gold:hover {
+            background-color: #b89b31;
+        }
+        .section-title {
+            border-bottom: 2px solid #D4AF37;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .form-input {
+            transition: border-color 0.3s ease;
+        }
+        .form-input:focus {
+            border-color: #D4AF37;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.5);
+        }
+        .spinner {
+            border-top-color: #D4AF37;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-white">
+                The Social <span class="gold-accent">Spark</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="hover:text-gold-accent transition">Home</a>
+                <a href="#services" class="hover:text-gold-accent transition">Services</a>
+                <a href="#about" class="hover:text-gold-accent transition">About</a>
+                <a href="#portfolio" class="hover:text-gold-accent transition">Portfolio</a>
+                <a href="#contact" class="hover:text-gold-accent transition">Contact</a>
+            </nav>
+            <a href="#contact" class="hidden md:inline-block btn-gold text-gray-900 font-semibold px-5 py-2 rounded-lg shadow-md">Get a Free Quote</a>
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#home" class="block py-2 hover:text-gold-accent transition">Home</a>
+            <a href="#services" class="block py-2 hover:text-gold-accent transition">Services</a>
+            <a href="#about" class="block py-2 hover:text-gold-accent transition">About</a>
+            <a href="#portfolio" class="block py-2 hover:text-gold-accent transition">Portfolio</a>
+            <a href="#contact" class="block py-2 hover:text-gold-accent transition">Contact</a>
+            <a href="#contact" class="mt-2 block btn-gold text-gray-900 font-semibold px-5 py-2 rounded-lg text-center">Get a Free Quote</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg">
+        <div class="container mx-auto px-6 py-32 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-4">
+                Igniting Brands in <span class="gold-accent">Indore</span> & Beyond
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8">
+                We are The Social Spark, a creative agency specializing in strategic social media, stunning design, and powerful web solutions to make your brand shine.
+            </p>
+            <a href="#services" class="btn-gold text-gray-900 font-bold px-8 py-4 rounded-lg text-lg shadow-xl">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="section-title">Our Core Services</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Service 1: Social Media -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg text-center flex flex-col">
+                    <div class="mb-4">
+                        <svg class="w-16 h-16 mx-auto gold-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Social Media Management</h3>
+                    <p class="text-gray-400 flex-grow">From content creation to community growth, we build and manage a powerful social media presence that connects with your audience and drives results.</p>
+                    <!-- Gemini Feature: Social Post Idea Generator -->
+                    <div class="mt-6 border-t border-gray-700 pt-4">
+                        <h4 class="text-lg font-semibold text-white mb-2">✨ AI Social Post Generator</h4>
+                        <input id="post-idea-input" type="text" placeholder="e.g., Diwali cafe offer" class="form-input w-full bg-gray-800 border-2 border-gray-700 rounded-lg p-2 text-white mb-2">
+                        <button id="generate-post-idea-btn" class="btn-gold text-gray-900 font-semibold px-4 py-2 rounded-lg w-full text-sm">Generate Idea</button>
+                        <div id="post-idea-output" class="text-left mt-3 text-gray-300 bg-gray-800 p-3 rounded-lg min-h-[50px]"></div>
+                    </div>
+                </div>
+                <!-- Service 2: Creative Design -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 transition duration-300">
+                    <div class="mb-4">
+                        <svg class="w-16 h-16 mx-auto gold-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Creative Design</h3>
+                    <p class="text-gray-400">Make a lasting impression with stunning posters, banners, and digital graphics. Our designs capture your brand's essence and command attention.</p>
+                </div>
+                <!-- Service 3: Web Development -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg text-center transform hover:-translate-y-2 transition duration-300">
+                    <div class="mb-4">
+                        <svg class="w-16 h-16 mx-auto gold-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Web Design & Development</h3>
+                    <p class="text-gray-400">Your website is your digital home. We design and build fast, responsive, and user-friendly websites that convert visitors into customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-1/2">
+                <img src="https://placehold.co/600x400/1F2937/D4AF37?text=Our+Team" alt="The Social Spark Team" class="rounded-lg shadow-xl">
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    <span class="section-title">Your Local Digital Partner in Indore</span>
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    The Social Spark was born from a passion for helping businesses in Indore and Madhya Pradesh thrive in the digital age. We're not just another agency; we're your creative partners, dedicated to understanding your unique goals and crafting strategies that deliver real, measurable results.
+                </p>
+                <p class="text-gray-400">
+                    Our mission is simple: to combine data-driven strategy with creative flair to tell your brand's story in the most compelling way possible. We believe in building relationships, not just campaigns.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="section-title">Our Recent Work</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/FFFFFF?text=Social+Media+Campaign" alt="Portfolio Item 1" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-commerce Social Campaign</h3>
+                        <p class="text-gray-400 text-sm">Social Media Management</p>
+                    </div>
+                </div>
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/FFFFFF?text=Event+Poster+Design" alt="Portfolio Item 2" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Local Indore Event Poster</h3>
+                        <p class="text-gray-400 text-sm">Creative Design</p>
+                    </div>
+                </div>
+                <div class="bg-gray-900 rounded-lg shadow-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/111827/FFFFFF?text=Restaurant+Website" alt="Portfolio Item 3" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Cafe Website Redesign</h3>
+                        <p class="text-gray-400 text-sm">Web Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                <span class="section-title">Let's Create a Spark Together</span>
+            </h2>
+            <div class="max-w-3xl mx-auto">
+                <form id="contact-form" class="space-y-6">
+                    <div class="flex flex-col md:flex-row gap-6">
+                        <input type="text" placeholder="Your Name" class="form-input w-full bg-gray-800 border-2 border-gray-700 rounded-lg p-3 text-white" required>
+                        <input type="email" placeholder="Your Email" class="form-input w-full bg-gray-800 border-2 border-gray-700 rounded-lg p-3 text-white" required>
+                    </div>
+                    <!-- Gemini Feature: Project Brief Assistant -->
+                    <div>
+                        <label for="project-idea-input" class="block text-sm font-medium text-gray-300 mb-1">Tell us about your project...</label>
+                        <textarea id="project-description" placeholder="Describe your project here..." rows="5" class="form-input w-full bg-gray-800 border-2 border-gray-700 rounded-lg p-3 text-white" required></textarea>
+                        <div class="mt-4 p-4 bg-gray-800 rounded-lg border border-gray-700">
+                             <label for="project-idea-helper" class="block text-sm font-medium text-white mb-2">Need help? Let our AI assistant draft a brief for you!</label>
+                             <div class="flex items-center gap-2">
+                                <input id="project-idea-input-helper" type="text" placeholder="e.g., A new cafe in Indore" class="form-input w-full bg-gray-700 border-2 border-gray-600 rounded-lg p-2 text-white">
+                                <button type="button" id="generate-brief-btn" class="btn-gold text-gray-900 font-semibold px-4 py-2 rounded-lg whitespace-nowrap">✨ Spark Idea</button>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn-gold text-gray-900 font-bold px-8 py-3 rounded-lg text-lg shadow-xl w-full md:w-auto">Send Message</button>
+                    </div>
+                </form>
+                <div id="form-message" class="text-center mt-4 text-lg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <div class="text-2xl font-bold text-white mb-4">
+                The Social <span class="gold-accent">Spark</span>
+            </div>
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="hover:text-gold-accent transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="hover:text-gold-accent transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.343 2.525c.636-.247 1.363-.416 2.427-.465C9.793 2.013 10.147 2 12.315 2zm-1.161 1.545a1.545 1.545 0 100 3.09 1.545 1.545 0 000-3.09zM12 6.865a5.135 5.135 0 100 10.27 5.135 5.135 0 000-10.27zm0 1.545a3.59 3.59_0 110 7.18 3.59 3.59 0 010-7.18z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="#" class="hover:text-gold-accent transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" /></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 The Social Spark. All Rights Reserved. Designed in Indore, India.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Gemini API Call Function ---
+        async function callGemini(prompt, retries = 3, delay = 1000) {
+            const apiKey = ""; // API key will be provided by the environment
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{
+                    parts: [{ text: prompt }]
+                }]
+            };
+
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    const result = await response.json();
+                    
+                    if (result.candidates && result.candidates.length > 0 &&
+                        result.candidates[0].content && result.candidates[0].content.parts &&
+                        result.candidates[0].content.parts.length > 0) {
+                        return result.candidates[0].content.parts[0].text;
+                    } else {
+                         throw new Error("Invalid response structure from API.");
+                    }
+                } catch (error) {
+                    if (i === retries - 1) {
+                        console.error("API call failed after multiple retries:", error);
+                        return "Sorry, there was an error generating a response. Please try again.";
+                    }
+                    await new Promise(res => setTimeout(res, delay * Math.pow(2, i)));
+                }
+            }
+        }
+
+        // --- Feature 1: AI Social Post Generator ---
+        const generatePostBtn = document.getElementById('generate-post-idea-btn');
+        const postIdeaInput = document.getElementById('post-idea-input');
+        const postIdeaOutput = document.getElementById('post-idea-output');
+
+        generatePostBtn.addEventListener('click', async () => {
+            const topic = postIdeaInput.value;
+            if (!topic) {
+                postIdeaOutput.textContent = "Please enter a topic first.";
+                return;
+            }
+
+            postIdeaOutput.innerHTML = '<div class="flex justify-center items-center h-full"><div class="spinner w-6 h-6 rounded-full border-4 border-t-4 border-gray-200"></div></div>';
+            generatePostBtn.disabled = true;
+
+            const prompt = `Generate a creative and engaging social media post idea for an Indian audience about: "${topic}". Include a catchy caption, relevant hashtags, and a visual idea. Format it nicely.`;
+            const result = await callGemini(prompt);
+            
+            postIdeaOutput.innerHTML = result.replace(/\n/g, '<br>'); // Format for HTML
+            generatePostBtn.disabled = false;
+        });
+
+        // --- Feature 2: AI Project Brief Assistant ---
+        const generateBriefBtn = document.getElementById('generate-brief-btn');
+        const briefIdeaInput = document.getElementById('project-idea-input-helper');
+        const projectDescriptionTextarea = document.getElementById('project-description');
+
+        generateBriefBtn.addEventListener('click', async () => {
+            const idea = briefIdeaInput.value;
+            if (!idea) {
+                projectDescriptionTextarea.placeholder = "Please enter a basic idea first.";
+                return;
+            }
+
+            const originalText = generateBriefBtn.innerHTML;
+            generateBriefBtn.innerHTML = '<div class="spinner w-5 h-5 mx-auto"></div>';
+            generateBriefBtn.disabled = true;
+
+            const prompt = `Act as a project manager at a digital agency. A potential client from Indore, India, has a basic idea: "${idea}". Expand this into a concise and professional project brief for our contact form. Cover the potential goals, target audience, and key services required (like branding, web design, social media). Keep it under 150 words.`;
+            const result = await callGemini(prompt);
+
+            projectDescriptionTextarea.value = result;
+            generateBriefBtn.innerHTML = originalText;
+            generateBriefBtn.disabled = false;
+        });
+
+
+        // --- Existing JavaScript ---
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu on link click
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            formMessage.textContent = 'Thank you for your message! We will get back to you shortly.';
+            formMessage.style.color = '#D4AF37';
+            contactForm.reset();
+            setTimeout(() => {
+                formMessage.textContent = '';
+            }, 5000);
+        });
+    </script>
+
+</body>
+</html>
